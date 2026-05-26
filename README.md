@@ -15,19 +15,19 @@ AutoSys 是一个基于大语言模型的分层多智能体系统，致力于在
 
 ```mermaid
 graph TD
-    A[自然语言指令] --> B[Orchestrator Agent]
-    B --> C[Architecture Agent]
-    B --> D[Coding Agent]
-    B --> E[Testing Agent]
-    B --> F[PR Agent]
-    C --> G[MiMo-V2.5-Pro (MoE)]
+    A["自然语言指令"] --> B["Orchestrator Agent"]
+    B --> C["Architecture Agent"]
+    B --> D["Coding Agent"]
+    B --> E["Testing Agent"]
+    B --> F["PR Agent"]
+    C --> G["MiMo-V2.5-Pro (MoE)"]
     D --> G
     E --> G
     F --> G
-    G --> H[长期记忆 / 向量数据库]
-    G --> I[工具调用: Git, CMake, LLVM, pytest]
-    I --> J[执行环境 / 沙箱]
-    J --> K[反馈 → 规划迭代]
+    G --> H["长期记忆 / 向量数据库"]
+    G --> I["工具调用: Git, CMake, LLVM, pytest"]
+    I --> J["执行环境 / 沙箱"]
+    J --> K["反馈 → 规划迭代"]
 ```
 
 ## 🔄 迁移动机：从 CODEX / Claude Code 到小米 MiMo
